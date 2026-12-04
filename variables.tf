@@ -19,11 +19,6 @@ variable "subnet_id" {
   type        = string
 }
 
-variable "instance_name"{
-  description="Name tag for the Jenkins EC2 instance."
-  type=string
-  default="workshop-jenkins"
-}
 
 variable "ingress_rules" {
   description = "Inbound security group rules for the workshop Jenkins host."
