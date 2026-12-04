@@ -9,7 +9,7 @@ module "jenkins_ec2" {
 }
 
 module "jenkins_ssh_key" {
-  source         = "git::https://github.com/Darshanbc/devops-workshop-terraform-modules.git//local-file?ref=local-file&depth=1"
+  source         = "git::https://github.com/pranaam19/devops-workshop-terraform-modules.git//local-file?ref=local-file&depth=1"
   fileName       = var.fileName
   content        = "${chomp(module.jenkins_ec2.private_key)}\n"
   filePermission = var.filePermission
