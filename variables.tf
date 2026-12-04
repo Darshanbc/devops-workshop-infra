@@ -41,5 +41,6 @@ variable "ingress_rules" {
   nullable = false
 }
 # -------------------------Jenkins file variables-------------------
+variable "instance_name" { type = string }
 variable "fileName" { type = string }
 variable "filePermission" { type = string }
