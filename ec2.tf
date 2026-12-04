@@ -4,8 +4,8 @@ module "jenkins_ec2" {
   ami_id        = var.ami_id
   instance_type = var.instance_type
   subnet_id     = var.subnet_id
-  ingress_rules = var.ingress_rules
   instance_name = var.instance_name
+  ingress_rules = var.ingress_rules
 }
 
 module "jenkins_ssh_key" {
