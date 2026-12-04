@@ -19,6 +19,7 @@ variable "subnet_id" {
   type        = string
 }
 
+
 variable "ingress_rules" {
   description = "Inbound security group rules for the workshop Jenkins host."
   type = list(object({

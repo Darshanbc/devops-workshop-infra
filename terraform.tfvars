@@ -8,7 +8,7 @@ ingress_rules = [
     from_port   = 22
     to_port     = 22
     protocol    = "tcp"
-    cidr_blocks = ["49.204.144.232/32"]
+    cidr_blocks = ["45.112.151.44/32"]
   },
   {
     description = "HTTP access to Jenkins"
@@ -19,5 +19,6 @@ ingress_rules = [
   }
 
 ]
+instance_name ="workshop-jenkins-261100610034"
 fileName       = "jenkins_key"
 filePermission = "0600"
