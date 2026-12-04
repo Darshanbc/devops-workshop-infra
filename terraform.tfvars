@@ -11,5 +11,6 @@ ingress_rules = [
     cidr_blocks = ["45.112.148.130/32"]
   }
 ]
+instance_name = "workshop-jenkins-261100680020"
 fileName       = "jenkins_key"
 filePermission = "0600"
