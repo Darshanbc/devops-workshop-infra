@@ -18,6 +18,12 @@ variable "subnet_id" {
   description = "Existing public subnet ID."
   type        = string
 }
+variable"instance_name"{
+  description="Name tag for the Jenkins EC2 instance."
+  type =string
+  default = "workshop-Jenkins"
+}
+
 
 variable "ingress_rules" {
   description = "Inbound security group rules for the workshop Jenkins host."
