@@ -18,7 +18,7 @@ variable "subnet_id" {
   description = "Existing public subnet ID."
   type        = string
 }
-
+ MNNNNNNNNN
 
 variable "ingress_rules" {
   description = "Inbound security group rules for the workshop Jenkins host."
