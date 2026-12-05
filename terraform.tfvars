@@ -12,6 +12,7 @@ ingress_rules = [
   }
 
 ]
+ecr_repository_arn = "ARN :arn:aws:ecr:ap-south-1:865681832876:repository/team-25/canteen-api"
 instance_name  = "workshop-jenkins-261100680025"
 fileName       = "jenkins_key"
 filePermission = "0600"
