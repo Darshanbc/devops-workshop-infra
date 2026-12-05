@@ -6,7 +6,7 @@ module "jenkins_ec2" {
   subnet_id     = var.subnet_id
   instance_name = var.instance_name
   ingress_rules = var.ingress_rules
-  ecr_repository_arn = "865681832876.dkr.ecr.ap-south-1.amazonaws.com/team-25/canteen-api"
+  ecr_repository_arn = "arn:aws:ecr:ap-south-1:865681832876:repository/team-25/canteen-api"
 }
 
 module "jenkins_ssh_key" {
